@@ -1,0 +1,12 @@
+Bottle
+Copyright 2026 Summerwave Team
+
+This product is licensed under the Apache License, Version 2.0.
+See the LICENSE file for the full text.
+
+Bottle hosts payloads built from third-party sources. Each payload is that
+upstream project's software, redistributed unmodified in substance (repacked
+and, where needed, relinked so that its libraries resolve inside the install
+tree). The upstream license governs each payload and is not covered by the
+Apache License above. `wave info <package>` and the upstream project's own
+release notes describe it.
